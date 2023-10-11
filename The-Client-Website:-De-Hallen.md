@@ -16,6 +16,19 @@ Ontwerp en ontwikkel een online platform waar buurtinitiatieven uit Oud-West een
 
 ## 3. Bouwen
 
+HTML/CSS Styleguide:
+
+1. "Indentation" verplaats je nested elements met twee spaties naar voren om je code leesbaarder te maken. deze spreekt voor zich maar ik vind het belangrijk omdat het dan makkelijker wordt om je code overzichtelijk te houden maar ook om later terug te gaan en dingen aan te passen. dit zal je altijd terug zien komen in mijn code.
+
+ 2. "Comments" het zetten van comments boven stukken code om een duidelijke uitleg te geven wat het stukje code precies doet of veranderd. dit vind ik fijn ook voor mezelf om later terug te lezen, of om snel een stuk code terug te vinden. dit zal je daarom ook altijd terug zien in mijn HTML/CSS en Javascript. 
+
+3. "HTML/CSS Validity" het gebruik van code validators om een goed beeld te krijgen van potentiele fouten in je code. dit wil ik voornamelijk gebruiken om te kijken of mijn code "clean" genoeg is. ook het vinden van potentiele bugs is een belangrijke reden voor het gebruik van de validators.
+
+4. "Shorthand properties CSS" Met deze shorthand properties kun je de stijl van elementen in je webpagina's op een compacte manier definiëren, wat de leesbaarheid van je CSS-code verbetert en het gemakkelijker maakt om wijzigingen aan te brengen. in plaats van het complexer te maken dan nodig. ik ben nog een beginner maar ik zal mijn best doen shorthand properties te gebruiken waar mogelijk. 
+
+5. "Class Naming" geef duidelijke namen bij het toewijzen van class attributes om de code leesbaar en begrijpelijk te maken voor iedereen.
+
+
 ## 4. Integreren
 
 ## 5. Testen
