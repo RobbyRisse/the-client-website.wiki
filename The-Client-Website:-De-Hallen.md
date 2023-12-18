@@ -11,8 +11,21 @@ Ontwerp en ontwikkel een online platform waar buurtinitiatieven uit Oud-West een
 # Development Lifecycle
 
 ## 1. Analyseren
+Wat heeft de eindgebruiker nodig? het doel van de website is het creeren van een makkelijk te gebruiken pagina voor het bekijken en aanbieden van buurtinitiatieven in Amsterdam-West. Dit zijn de dingen die daarbij belangrijk zijn:
+
+Ik heb gekozen om de pagina 'Buurtplaats' te noemen dit omdat het een soort marktplaats moet zijn voor de buurt. 
+We hebben een Homepagina en een speciale pagina voor de Buurtplaats nodig. 
+
+Om het makkelijk te maken voor de gebruiker heb ik ervoor gekozen om een menu met tabs te gebruiken op de buurtplaats pagina.
+het goal is om het voor de gebruiker makkelijk te maken om alle aanbiedingen en gezochte initiatieven te bekijken. 
+
+Ook wil ik een like en scrollfunctie in het menu, zodat de gebruiker makkelijk door alle aanbiedingen kan scrollen en als zij een aanbieding vinden waar zij naar zochten, deze aanbieding liken en opslaan.  
+
 
 ## 2. Ontwerpen
+Het Design idee was om de pagina en het buurtplaats menu minimalistisch te houden en om het makkelijk te houden voor de gebruiker. functionaliteit is belangrijker dan esthetische bedoelingen.
+
+
 
 ## 3. Bouwen
 
@@ -30,9 +43,9 @@ HTML/CSS Styleguide:
 
 
 ## 4. Integreren
-
+Ik heb alle aanpassingen gepushed naar mijn main branch in github.
 ## 5. Testen
-
+Accessibility, Performance, User testing 
 
 
 
